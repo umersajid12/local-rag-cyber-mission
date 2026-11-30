@@ -1,0 +1,42 @@
+# FINAL — BRANCHING robustness condition (Milestone 7 design freeze). DO NOT EDIT.
+# SECONDARY, retrieval-only robustness experiment. NOT part of the primary final
+# LLM matrix (see FINAL_EXPERIMENT_PROTOCOL.md §methods and Milestone 7 §4).
+# Shared dependencies in the backbone; primary mission_impact chains remain
+# independent and single-target by construction. Seed 9201 (final group).
+# This file is NOT executed during Milestone 7 (design freeze only).
+dataset:
+  name: final-branching
+  description: "FINAL branching robustness benchmark (secondary, retrieval-only)"
+
+seed: 9201
+
+graph:
+  missions: 5
+  capabilities_per_mission: 2
+  op_services_per_capability: 1
+  services_per_op_service: 1
+  applications_per_service: 1
+  hosts_per_application: 1
+
+branching:
+  shared_op_service_probability: 0.30
+
+noise:
+  enabled: false
+  distractor_chains: 0
+
+events:
+  count: 20
+
+questions:
+  primary_family: mission_impact
+  mission_depths:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+  chains_per_depth: 30
+  depths: []
+  questions_per_depth: 0
+  families: []

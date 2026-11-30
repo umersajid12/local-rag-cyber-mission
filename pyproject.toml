@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "missionrag"
+version = "0.1.0"
+description = "Graph-Augmented Local LLMs for Mission-Aware Cyber Situational Awareness"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7.0",
+    "pyyaml>=6.0.1",
+    "click>=8.1.7",
+    "networkx>=3.3",
+    "pandas>=2.2.2",
+    "numpy>=1.26.4",
+    "scipy>=1.13.0",
+    "matplotlib>=3.9.0",
+    "fastapi>=0.111.0",
+    "uvicorn>=0.30.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.4.8",
+    "mypy>=1.10.0",
+]
+vector = [
+    "faiss-cpu>=1.8.0",
+    "sentence-transformers>=3.0.0",
+]
+neo4j = [
+    "neo4j>=5.20.0",
+]
+
+[project.scripts]
+missionrag = "missionrag.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v --tb=short"
+markers = [
+    "unit: unit tests (no external services)",
+    "integration: requires Docker services",
+    "llm: requires Ollama and a loaded model (slow)",
+]
+filterwarnings = [
+    "error",
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+# UP017 rewrites `timezone.utc` to `datetime.UTC`, which only exists on 3.11+.
+# We target 3.10, so keep timezone.utc.
+ignore = ["UP017"]
+
+[tool.ruff.lint.per-file-ignores]
+# CLI scripts adjust sys.path before importing the package, so imports
+# legitimately appear after top-of-file statements.
+"scripts/*.py" = ["E402"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = false
+ignore_missing_imports = true

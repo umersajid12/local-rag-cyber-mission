@@ -1,0 +1,14 @@
+{
+  "methods": [
+    "vector_rag",
+    "iterative_vector_rag",
+    "graph_rag",
+    "oracle_graph"
+  ],
+  "mean_generation_latency_s": [
+    23.210931550393056,
+    12.789317195333158,
+    27.648328453986544,
+    17.908676991899924
+  ]
+}

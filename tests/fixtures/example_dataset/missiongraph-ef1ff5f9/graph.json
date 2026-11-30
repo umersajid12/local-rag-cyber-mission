@@ -1,0 +1,1353 @@
+{
+  "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+  "dataset_id": "missiongraph-ef1ff5f9",
+  "seed": 1,
+  "nodes": [
+    {
+      "id": "mission-001",
+      "node_type": "Mission",
+      "name": "Mission-0",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-002",
+      "node_type": "Capability",
+      "name": "Capability-1",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-003",
+      "node_type": "OperationalService",
+      "name": "OpService-2",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-004",
+      "node_type": "TechnicalService",
+      "name": "TechService-3",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-005",
+      "node_type": "Application",
+      "name": "App-4",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-006",
+      "node_type": "Host",
+      "name": "Host-5",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-007",
+      "node_type": "Mission",
+      "name": "Mission-6",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-008",
+      "node_type": "Capability",
+      "name": "Capability-7",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-009",
+      "node_type": "OperationalService",
+      "name": "OpService-8",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-010",
+      "node_type": "TechnicalService",
+      "name": "TechService-9",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-011",
+      "node_type": "Application",
+      "name": "App-10",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-012",
+      "node_type": "Host",
+      "name": "Host-11",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-013",
+      "node_type": "Mission",
+      "name": "Mission-12",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-014",
+      "node_type": "Capability",
+      "name": "Capability-13",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-015",
+      "node_type": "OperationalService",
+      "name": "OpService-14",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-016",
+      "node_type": "TechnicalService",
+      "name": "TechService-15",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-017",
+      "node_type": "TechnicalService",
+      "name": "TechService-16",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-018",
+      "node_type": "Application",
+      "name": "App-17",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-019",
+      "node_type": "Host",
+      "name": "Host-18",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-020",
+      "node_type": "Mission",
+      "name": "Mission-19",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-021",
+      "node_type": "Capability",
+      "name": "Capability-20",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-022",
+      "node_type": "OperationalService",
+      "name": "OpService-21",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-023",
+      "node_type": "TechnicalService",
+      "name": "TechService-22",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-024",
+      "node_type": "TechnicalService",
+      "name": "TechService-23",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-025",
+      "node_type": "Application",
+      "name": "App-24",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-026",
+      "node_type": "Host",
+      "name": "Host-25",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-027",
+      "node_type": "Mission",
+      "name": "Mission-26",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-028",
+      "node_type": "Capability",
+      "name": "Capability-27",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-029",
+      "node_type": "OperationalService",
+      "name": "OpService-28",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-030",
+      "node_type": "TechnicalService",
+      "name": "TechService-29",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-031",
+      "node_type": "TechnicalService",
+      "name": "TechService-30",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-032",
+      "node_type": "TechnicalService",
+      "name": "TechService-31",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-033",
+      "node_type": "Application",
+      "name": "App-32",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-034",
+      "node_type": "Host",
+      "name": "Host-33",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-035",
+      "node_type": "Mission",
+      "name": "Mission-34",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-036",
+      "node_type": "Capability",
+      "name": "Capability-35",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-037",
+      "node_type": "OperationalService",
+      "name": "OpService-36",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-038",
+      "node_type": "TechnicalService",
+      "name": "TechService-37",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-039",
+      "node_type": "TechnicalService",
+      "name": "TechService-38",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-040",
+      "node_type": "TechnicalService",
+      "name": "TechService-39",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-041",
+      "node_type": "Application",
+      "name": "App-40",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-042",
+      "node_type": "Host",
+      "name": "Host-41",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-043",
+      "node_type": "Mission",
+      "name": "Mission-42",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-044",
+      "node_type": "Capability",
+      "name": "Capability-43",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-045",
+      "node_type": "OperationalService",
+      "name": "OpService-44",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-046",
+      "node_type": "TechnicalService",
+      "name": "TechService-45",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-047",
+      "node_type": "TechnicalService",
+      "name": "TechService-46",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-048",
+      "node_type": "TechnicalService",
+      "name": "TechService-47",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-049",
+      "node_type": "TechnicalService",
+      "name": "TechService-48",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-050",
+      "node_type": "Application",
+      "name": "App-49",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-051",
+      "node_type": "Host",
+      "name": "Host-50",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-052",
+      "node_type": "Mission",
+      "name": "Mission-51",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-053",
+      "node_type": "Capability",
+      "name": "Capability-52",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-054",
+      "node_type": "OperationalService",
+      "name": "OpService-53",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-055",
+      "node_type": "TechnicalService",
+      "name": "TechService-54",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-056",
+      "node_type": "TechnicalService",
+      "name": "TechService-55",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-057",
+      "node_type": "TechnicalService",
+      "name": "TechService-56",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-058",
+      "node_type": "TechnicalService",
+      "name": "TechService-57",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-059",
+      "node_type": "Application",
+      "name": "App-58",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-060",
+      "node_type": "Host",
+      "name": "Host-59",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-061",
+      "node_type": "Mission",
+      "name": "Mission-60",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-062",
+      "node_type": "Capability",
+      "name": "Capability-61",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-063",
+      "node_type": "OperationalService",
+      "name": "OpService-62",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-064",
+      "node_type": "TechnicalService",
+      "name": "TechService-63",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-065",
+      "node_type": "TechnicalService",
+      "name": "TechService-64",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-066",
+      "node_type": "TechnicalService",
+      "name": "TechService-65",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-067",
+      "node_type": "TechnicalService",
+      "name": "TechService-66",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-068",
+      "node_type": "TechnicalService",
+      "name": "TechService-67",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-069",
+      "node_type": "Application",
+      "name": "App-68",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-070",
+      "node_type": "Host",
+      "name": "Host-69",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-071",
+      "node_type": "Mission",
+      "name": "Mission-70",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-072",
+      "node_type": "Capability",
+      "name": "Capability-71",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-073",
+      "node_type": "OperationalService",
+      "name": "OpService-72",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-074",
+      "node_type": "TechnicalService",
+      "name": "TechService-73",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-075",
+      "node_type": "TechnicalService",
+      "name": "TechService-74",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-076",
+      "node_type": "TechnicalService",
+      "name": "TechService-75",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-077",
+      "node_type": "TechnicalService",
+      "name": "TechService-76",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-078",
+      "node_type": "TechnicalService",
+      "name": "TechService-77",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-079",
+      "node_type": "Application",
+      "name": "App-78",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-080",
+      "node_type": "Host",
+      "name": "Host-79",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-081",
+      "node_type": "Mission",
+      "name": "Mission-A",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-082",
+      "node_type": "Capability",
+      "name": "Capability-81",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-083",
+      "node_type": "OperationalService",
+      "name": "OpService-82",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-084",
+      "node_type": "TechnicalService",
+      "name": "TechService-83",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-085",
+      "node_type": "Application",
+      "name": "App-84",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-086",
+      "node_type": "Host",
+      "name": "Host-85",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "mission-087",
+      "node_type": "Mission",
+      "name": "Mission-B",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "capability-088",
+      "node_type": "Capability",
+      "name": "Capability-87",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "operationalservice-089",
+      "node_type": "OperationalService",
+      "name": "OpService-88",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "technicalservice-090",
+      "node_type": "TechnicalService",
+      "name": "TechService-89",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "application-091",
+      "node_type": "Application",
+      "name": "App-90",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "host-092",
+      "node_type": "Host",
+      "name": "Host-91",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "cyberevent-093",
+      "node_type": "CyberEvent",
+      "name": "AvailabilityIncident-92",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "cyberevent-094",
+      "node_type": "CyberEvent",
+      "name": "AvailabilityIncident-93",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "cyberevent-095",
+      "node_type": "CyberEvent",
+      "name": "AvailabilityIncident-94",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "cyberevent-096",
+      "node_type": "CyberEvent",
+      "name": "AvailabilityIncident-95",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-001",
+      "source_id": "mission-001",
+      "target_id": "capability-002",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-002",
+      "source_id": "capability-002",
+      "target_id": "operationalservice-003",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-003",
+      "source_id": "operationalservice-003",
+      "target_id": "technicalservice-004",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-004",
+      "source_id": "technicalservice-004",
+      "target_id": "application-005",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-005",
+      "source_id": "application-005",
+      "target_id": "host-006",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-006",
+      "source_id": "mission-007",
+      "target_id": "capability-008",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-007",
+      "source_id": "capability-008",
+      "target_id": "operationalservice-009",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-008",
+      "source_id": "operationalservice-009",
+      "target_id": "technicalservice-010",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-009",
+      "source_id": "technicalservice-010",
+      "target_id": "application-011",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-010",
+      "source_id": "application-011",
+      "target_id": "host-012",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-011",
+      "source_id": "mission-013",
+      "target_id": "capability-014",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-012",
+      "source_id": "capability-014",
+      "target_id": "operationalservice-015",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-013",
+      "source_id": "operationalservice-015",
+      "target_id": "technicalservice-016",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-014",
+      "source_id": "technicalservice-016",
+      "target_id": "technicalservice-017",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-015",
+      "source_id": "technicalservice-017",
+      "target_id": "application-018",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-016",
+      "source_id": "application-018",
+      "target_id": "host-019",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-017",
+      "source_id": "mission-020",
+      "target_id": "capability-021",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-018",
+      "source_id": "capability-021",
+      "target_id": "operationalservice-022",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-019",
+      "source_id": "operationalservice-022",
+      "target_id": "technicalservice-023",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-020",
+      "source_id": "technicalservice-023",
+      "target_id": "technicalservice-024",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-021",
+      "source_id": "technicalservice-024",
+      "target_id": "application-025",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-022",
+      "source_id": "application-025",
+      "target_id": "host-026",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-023",
+      "source_id": "mission-027",
+      "target_id": "capability-028",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-024",
+      "source_id": "capability-028",
+      "target_id": "operationalservice-029",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-025",
+      "source_id": "operationalservice-029",
+      "target_id": "technicalservice-030",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-026",
+      "source_id": "technicalservice-030",
+      "target_id": "technicalservice-031",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-027",
+      "source_id": "technicalservice-031",
+      "target_id": "technicalservice-032",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-028",
+      "source_id": "technicalservice-032",
+      "target_id": "application-033",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-029",
+      "source_id": "application-033",
+      "target_id": "host-034",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-030",
+      "source_id": "mission-035",
+      "target_id": "capability-036",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-031",
+      "source_id": "capability-036",
+      "target_id": "operationalservice-037",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-032",
+      "source_id": "operationalservice-037",
+      "target_id": "technicalservice-038",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-033",
+      "source_id": "technicalservice-038",
+      "target_id": "technicalservice-039",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-034",
+      "source_id": "technicalservice-039",
+      "target_id": "technicalservice-040",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-035",
+      "source_id": "technicalservice-040",
+      "target_id": "application-041",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-036",
+      "source_id": "application-041",
+      "target_id": "host-042",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-037",
+      "source_id": "mission-043",
+      "target_id": "capability-044",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-038",
+      "source_id": "capability-044",
+      "target_id": "operationalservice-045",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-039",
+      "source_id": "operationalservice-045",
+      "target_id": "technicalservice-046",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-040",
+      "source_id": "technicalservice-046",
+      "target_id": "technicalservice-047",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-041",
+      "source_id": "technicalservice-047",
+      "target_id": "technicalservice-048",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-042",
+      "source_id": "technicalservice-048",
+      "target_id": "technicalservice-049",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-043",
+      "source_id": "technicalservice-049",
+      "target_id": "application-050",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-044",
+      "source_id": "application-050",
+      "target_id": "host-051",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-045",
+      "source_id": "mission-052",
+      "target_id": "capability-053",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-046",
+      "source_id": "capability-053",
+      "target_id": "operationalservice-054",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-047",
+      "source_id": "operationalservice-054",
+      "target_id": "technicalservice-055",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-048",
+      "source_id": "technicalservice-055",
+      "target_id": "technicalservice-056",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-049",
+      "source_id": "technicalservice-056",
+      "target_id": "technicalservice-057",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-050",
+      "source_id": "technicalservice-057",
+      "target_id": "technicalservice-058",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-051",
+      "source_id": "technicalservice-058",
+      "target_id": "application-059",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-052",
+      "source_id": "application-059",
+      "target_id": "host-060",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-053",
+      "source_id": "mission-061",
+      "target_id": "capability-062",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-054",
+      "source_id": "capability-062",
+      "target_id": "operationalservice-063",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-055",
+      "source_id": "operationalservice-063",
+      "target_id": "technicalservice-064",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-056",
+      "source_id": "technicalservice-064",
+      "target_id": "technicalservice-065",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-057",
+      "source_id": "technicalservice-065",
+      "target_id": "technicalservice-066",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-058",
+      "source_id": "technicalservice-066",
+      "target_id": "technicalservice-067",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-059",
+      "source_id": "technicalservice-067",
+      "target_id": "technicalservice-068",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-060",
+      "source_id": "technicalservice-068",
+      "target_id": "application-069",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-061",
+      "source_id": "application-069",
+      "target_id": "host-070",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-062",
+      "source_id": "mission-071",
+      "target_id": "capability-072",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-063",
+      "source_id": "capability-072",
+      "target_id": "operationalservice-073",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-064",
+      "source_id": "operationalservice-073",
+      "target_id": "technicalservice-074",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-065",
+      "source_id": "technicalservice-074",
+      "target_id": "technicalservice-075",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-066",
+      "source_id": "technicalservice-075",
+      "target_id": "technicalservice-076",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-067",
+      "source_id": "technicalservice-076",
+      "target_id": "technicalservice-077",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-068",
+      "source_id": "technicalservice-077",
+      "target_id": "technicalservice-078",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-069",
+      "source_id": "technicalservice-078",
+      "target_id": "application-079",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-070",
+      "source_id": "application-079",
+      "target_id": "host-080",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-071",
+      "source_id": "mission-081",
+      "target_id": "capability-082",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-072",
+      "source_id": "capability-082",
+      "target_id": "operationalservice-083",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-073",
+      "source_id": "operationalservice-083",
+      "target_id": "technicalservice-084",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-074",
+      "source_id": "technicalservice-084",
+      "target_id": "application-085",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-075",
+      "source_id": "application-085",
+      "target_id": "host-086",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-076",
+      "source_id": "mission-087",
+      "target_id": "capability-088",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-077",
+      "source_id": "capability-088",
+      "target_id": "operationalservice-089",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-078",
+      "source_id": "operationalservice-089",
+      "target_id": "technicalservice-090",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-079",
+      "source_id": "technicalservice-090",
+      "target_id": "application-091",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-080",
+      "source_id": "application-091",
+      "target_id": "host-092",
+      "relationship_type": "DEPENDS_ON",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-081",
+      "source_id": "cyberevent-093",
+      "target_id": "host-086",
+      "relationship_type": "AFFECTS",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-082",
+      "source_id": "cyberevent-094",
+      "target_id": "host-092",
+      "relationship_type": "AFFECTS",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-083",
+      "source_id": "cyberevent-095",
+      "target_id": "host-086",
+      "relationship_type": "AFFECTS",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    },
+    {
+      "id": "edge-084",
+      "source_id": "cyberevent-096",
+      "target_id": "host-092",
+      "relationship_type": "AFFECTS",
+      "scenario_id": "missiongraph-ef1ff5f9-scenario-001",
+      "attributes": {}
+    }
+  ]
+}

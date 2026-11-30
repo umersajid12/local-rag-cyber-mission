@@ -1,0 +1,32 @@
+# FINAL — model + embedding freeze (Milestone 7). DO NOT EDIT after freeze.
+# These are the exact values that completed the Milestone 6 pilot (source of
+# truth: results/raw/pilot-clean/manifest.json). config/models/local.yaml is
+# development scratch and is superseded by this file for the final experiment.
+llm:
+  provider: ollama
+  tag: qwen3:4b-instruct
+  digest: "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0"
+  quantization: Q4_K_M
+  ollama_version: "0.34.2"
+  base_url: http://localhost:11434
+  generation:
+    temperature: 0
+    seed: 42
+    num_ctx: 8192
+    num_predict: 256
+  # Structured output schema: missionrag.llm.answer.MissionImpactAnswer
+  # (affected_missions, dependency_path, explanation) — unchanged from M5/M6.
+  generation_config_hash: "8fcaae031edad95b"
+
+embedding:
+  provider: sentence-transformers
+  model: sentence-transformers/all-MiniLM-L6-v2
+  revision: null            # not pinned upstream; index metadata records the resolved snapshot
+  normalize: true
+  dimension: 384
+  index_type: IndexFlatIP
+
+prompt:
+  version: v001
+  path: prompts/answer/v001.txt
+  sha256: "210a4499066d7c702aead258ba09f59347372e9f770a9743a18817c512952e43"

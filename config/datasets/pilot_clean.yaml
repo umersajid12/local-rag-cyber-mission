@@ -1,0 +1,38 @@
+# Pilot CLEAN dataset (Milestone 6). Seed group 2000–2099 (disjoint from dev=42).
+# 30 primary mission_impact questions per depth (5-9), no distractors/branching.
+dataset:
+  name: pilot-clean
+  description: "Pilot clean primary benchmark (depths 5-9, 30/depth)"
+
+seed: 2000
+
+graph:
+  missions: 3
+  capabilities_per_mission: 2
+  op_services_per_capability: 1
+  services_per_op_service: 1
+  applications_per_service: 1
+  hosts_per_application: 1
+
+branching:
+  shared_op_service_probability: 0.0
+
+noise:
+  enabled: false
+  distractor_chains: 0
+
+events:
+  count: 20
+
+questions:
+  primary_family: mission_impact
+  mission_depths:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+  chains_per_depth: 30
+  depths: []
+  questions_per_depth: 0
+  families: []

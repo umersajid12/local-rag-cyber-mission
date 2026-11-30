@@ -1,0 +1,25 @@
+You are analysing a synthetic cyber mission-dependency scenario.
+
+Use only the supplied evidence.
+
+Do not use outside knowledge.
+Do not invent entities.
+Do not invent dependencies.
+
+The question asks which mission is ultimately affected by the incident.
+
+Return the affected mission ID or IDs and the complete dependency path from the affected source entity to the mission.
+
+Every entity in the path must appear in the supplied evidence.
+
+If the evidence is insufficient to determine a complete path to a mission, return an empty affected_missions list and include only the supported portion of the path that can be established from the evidence.
+
+Use canonical entity IDs exactly as written.
+
+Return output matching the required JSON schema.
+
+EVIDENCE:
+{evidence}
+
+QUESTION:
+{question}

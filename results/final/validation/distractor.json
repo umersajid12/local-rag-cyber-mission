@@ -1,0 +1,121 @@
+{
+  "condition": "distractor",
+  "dataset_id": "missiongraph-0614e8a1",
+  "dataset_dir": "data/generated/missiongraph-0614e8a1",
+  "seed": 9101,
+  "n_nodes": 1433,
+  "n_edges": 1250,
+  "n_primary_questions": 150,
+  "questions_by_depth": {
+    "5": 30,
+    "6": 30,
+    "7": 30,
+    "8": 30,
+    "9": 30
+  },
+  "all_ok": true,
+  "n_checks": 20,
+  "n_failed": 0,
+  "checks": [
+    {
+      "check": "node_ids_unique",
+      "ok": true,
+      "detail": "1433 ids, 1433 unique"
+    },
+    {
+      "check": "edge_ids_unique",
+      "ok": true,
+      "detail": "1250 ids"
+    },
+    {
+      "check": "all_edge_endpoints_exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "question_ids_unique",
+      "ok": true,
+      "detail": "150 questions"
+    },
+    {
+      "check": "source_node_type_is_host",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "target_type_is_mission",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "single_target_per_primary_question",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "depth_in_5_to_9",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "len_ground_truth_edges_equals_depth",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "len_ground_truth_nodes_equals_depth_plus_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ground_truth_path_exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no_answer_leakage",
+      "ok": true,
+      "detail": "leaking: []"
+    },
+    {
+      "check": "final_seed_matches_expected",
+      "ok": true,
+      "detail": "seed=9101"
+    },
+    {
+      "check": "final_seed_not_used_in_dev_pilot",
+      "ok": true,
+      "detail": "seed=9101"
+    },
+    {
+      "check": "thirty_questions_each_depth",
+      "ok": true,
+      "detail": "{5: 30, 6: 30, 7: 30, 8: 30, 9: 30}"
+    },
+    {
+      "check": "total_150_primary",
+      "ok": true,
+      "detail": "150"
+    },
+    {
+      "check": "metadata_distractor_chains_matches_expected",
+      "ok": true,
+      "detail": "metadata distractor_chains=30 (expected 30)"
+    },
+    {
+      "check": "non_source_hosts_consistent_with_distractors",
+      "ok": true,
+      "detail": "non_source_hosts=36 >= distractor_chains=30"
+    },
+    {
+      "check": "distractors_do_not_change_ground_truth",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "documents_map_exactly_to_source_edges",
+      "ok": true,
+      "detail": "1250 docs vs 1250 edges"
+    }
+  ]
+}

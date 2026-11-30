@@ -1,0 +1,110 @@
+# FINAL — experiment freeze (Milestone 7). DO NOT EDIT after freeze.
+# Authoritative narrative: FINAL_EXPERIMENT_PROTOCOL.md. This file is NOT
+# executed during Milestone 7 (design freeze only).
+
+research_question: >
+  How does cyber-to-mission dependency depth affect retrieval quality and
+  downstream reasoning accuracy when comparing vector, iterative-vector, and
+  graph-structured retrieval with a resource-constrained local language model?
+
+question_family: mission_impact          # primary family only; hierarchy_probe excluded from final
+depths: [5, 6, 7, 8, 9]                   # pre-specified categorical factor
+
+methods:
+  primary:                                # architecture comparison
+    - vector_rag
+    - iterative_vector_rag
+    - graph_rag
+  diagnostic:                             # NOT a competing architecture; reasoning ceiling
+    - oracle_graph
+
+conditions:
+  primary:                                # primary final LLM matrix
+    - clean
+    - distractor
+  secondary_robustness:                   # retrieval-only, NOT in primary LLM matrix
+    - branching
+
+sample_size:
+  questions_per_depth: 30
+  depths: 5
+  questions_per_condition: 150            # 30 x 5
+  primary_conditions: 2                   # clean + distractor
+  primary_question_instances: 300         # 150 x 2
+  methods_per_question: 4                 # vector, iterative_vector, graph, oracle
+  total_primary_generations: 1200         # 300 x 4
+
+seeds:
+  clean: 9001
+  distractor: 9101
+  branching_robustness: 9201
+  group: "9000-9999"                      # final; disjoint from dev(42)/fixture(1)/pilot(2000)
+
+retrieval:
+  vector_rag:
+    top_k: 12
+  iterative_vector_rag:
+    total_document_budget: 12             # equal to one-shot top_k (fairness)
+    initial_top_k: 3
+    per_frontier_top_k: 2
+    max_rounds: 9
+    stop_on_mission: true
+  graph_rag:
+    max_depth: 12
+    uses_ground_truth: false
+  oracle_graph:
+    role: diagnostic
+    provides: ground_truth_dependency_facts
+    serialization: same_as_graph_rag
+    labelled_in_prompt: false
+
+outcomes:
+  primary:
+    - mission_accuracy                    # primary end-to-end outcome
+    - retrieval_recall                    # primary retrieval outcome
+  secondary:
+    - retrieval_precision
+    - retrieval_f1
+    - path_edge_precision
+    - path_edge_recall
+    - path_edge_f1
+    - exact_path_match
+    - path_graph_valid
+    - path_connects_source_to_target
+    - path_contains_correct_mission
+    - unsupported_entity_rate
+    - unsupported_edge_rate
+    - retrieval_latency_ms
+    - generation_latency_ms
+    - total_latency_ms
+  conditional:
+    - mission_accuracy_given_complete_retrieval
+    - path_f1_given_complete_retrieval
+
+scoring:
+  identifier_matching: strict_canonical   # no fuzzy correction before primary scoring
+  near_match_identifier_diagnostic:       # exploratory only; never alters primary metrics
+    enabled: true
+    max_edit_distance: 1                  # Levenshtein
+    requires_unique_evidence_candidate: true
+    replaces_prediction: false
+
+statistics:
+  mission_accuracy:
+    test: exact_mcnemar
+    paired: true
+    multiple_comparison_correction: holm
+    primary_pairwise_comparisons:
+      - [graph_rag, vector_rag]
+      - [graph_rag, iterative_vector_rag]
+      - [iterative_vector_rag, vector_rag]
+    oracle_in_testing_family: false
+  retrieval_recall_and_path_f1:
+    method: paired_bootstrap_ci
+    resample_unit: question             # not per-edge
+    resamples: 10000
+    bootstrap_seed: 9000
+    ci: 0.95
+  depth_effect:
+    primary: depth_stratified_estimates
+    secondary_trend: spearman_depth_vs_recall

@@ -1,0 +1,10 @@
+| condition | method | N | success | retrieval_limited | reasoning_limited | parse_failures |
+| --- | --- | --- | --- | --- | --- | --- |
+| clean | vector_rag | 150 | 0 | 149 | 0 | 1 |
+| clean | iterative_vector_rag | 150 | 0 | 150 | 0 | 0 |
+| clean | graph_rag | 150 | 104 | 0 | 46 | 0 |
+| clean | oracle_graph | 150 | 102 | 0 | 48 | 0 |
+| distractor | vector_rag | 150 | 0 | 150 | 0 | 0 |
+| distractor | iterative_vector_rag | 150 | 0 | 150 | 0 | 0 |
+| distractor | graph_rag | 150 | 104 | 0 | 46 | 0 |
+| distractor | oracle_graph | 150 | 105 | 0 | 45 | 0 |

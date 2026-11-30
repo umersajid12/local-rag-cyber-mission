@@ -1,0 +1,52 @@
+{
+  "dataset_id": "missiongraph-e0dfba4f",
+  "name": "final-clean",
+  "description": "FINAL clean primary mission_impact benchmark (depths 5-9, 30/depth)",
+  "seed": 9001,
+  "generator_version": "2.0.0",
+  "config_hash": "2a9b06a53e18f83b",
+  "created_at": "2026-09-18T20:31:00.568127+00:00",
+  "total_nodes": 1253,
+  "total_edges": 1100,
+  "total_scenarios": 1,
+  "total_questions": 150,
+  "questions_by_depth": {
+    "5": 30,
+    "6": 30,
+    "7": 30,
+    "8": 30,
+    "9": 30
+  },
+  "questions_by_family": {
+    "mission_impact": 150
+  },
+  "graph_config": {
+    "missions": 3,
+    "capabilities_per_mission": 2,
+    "op_services_per_capability": 1,
+    "services_per_op_service": 1,
+    "applications_per_service": 1,
+    "hosts_per_application": 1
+  },
+  "branching_config": {
+    "shared_op_service_probability": 0.0
+  },
+  "noise_config": {
+    "enabled": false,
+    "distractor_chains": 0
+  },
+  "question_config": {
+    "primary_family": "mission_impact",
+    "mission_depths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "chains_per_depth": 30,
+    "depths": [],
+    "questions_per_depth": 0,
+    "families": []
+  }
+}

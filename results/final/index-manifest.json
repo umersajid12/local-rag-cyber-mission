@@ -1,0 +1,49 @@
+{
+  "frozen_embedding": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "normalize": true,
+    "dim": 384,
+    "index_type": "IndexFlatIP"
+  },
+  "indexes": {
+    "clean": {
+      "dataset_id": "missiongraph-e0dfba4f",
+      "metadata": {
+        "dataset_id": "missiongraph-e0dfba4f",
+        "document_count": 1100,
+        "embedding_provider": "sentence-transformers",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": null,
+        "embedding_dimension": 384,
+        "normalize": true,
+        "index_type": "IndexFlatIP",
+        "generator_version": "2.0.0"
+      },
+      "expected_doc_count": 1100,
+      "faiss_sha256": "512a509323899c8ba192aab1cfe9f7849ecd26996793a46814305d9b98deeaba",
+      "documents_sha256": "5e89968d5f4c3d69a5c9995a9daefb8f55997462918ad969714ec18a11b37a9c",
+      "metadata_sha256": "9db68b2bf7a26b908d1d6e1c22c80bfeb66679b26d4d4a97bcfbc7a5a717b6d3",
+      "ok": true
+    },
+    "distractor": {
+      "dataset_id": "missiongraph-0614e8a1",
+      "metadata": {
+        "dataset_id": "missiongraph-0614e8a1",
+        "document_count": 1250,
+        "embedding_provider": "sentence-transformers",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embedding_revision": null,
+        "embedding_dimension": 384,
+        "normalize": true,
+        "index_type": "IndexFlatIP",
+        "generator_version": "2.0.0"
+      },
+      "expected_doc_count": 1250,
+      "faiss_sha256": "cc0adb75e34a0ee59b712f74a0e252173cf31f08d3b791c2eb1b630fa5b0c327",
+      "documents_sha256": "13266bc132e34ec1de6e0989f707cbf46dd8cce5fe05be819c0a23549ba66134",
+      "metadata_sha256": "182cc88e3a959c5bb9b248513c882514437f976c297a682a2d07865a40d249e3",
+      "ok": true
+    }
+  },
+  "all_ok": true
+}

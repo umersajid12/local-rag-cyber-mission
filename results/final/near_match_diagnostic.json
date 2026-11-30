@@ -1,0 +1,50 @@
+{
+  "clean": {
+    "total_near_match_identifier_errors": 49,
+    "total_unsupported_identifiers": 87,
+    "rate": 0.5632183908045977,
+    "by_method": {
+      "vector_rag": {
+        "near_match": 2,
+        "unsupported": 2
+      },
+      "iterative_vector_rag": {
+        "near_match": 0,
+        "unsupported": 8
+      },
+      "graph_rag": {
+        "near_match": 23,
+        "unsupported": 37
+      },
+      "oracle_graph": {
+        "near_match": 24,
+        "unsupported": 40
+      }
+    },
+    "note": "Diagnostic only; does not alter any primary/secondary metric."
+  },
+  "distractor": {
+    "total_near_match_identifier_errors": 44,
+    "total_unsupported_identifiers": 78,
+    "rate": 0.5641025641025641,
+    "by_method": {
+      "vector_rag": {
+        "near_match": 0,
+        "unsupported": 0
+      },
+      "iterative_vector_rag": {
+        "near_match": 0,
+        "unsupported": 3
+      },
+      "graph_rag": {
+        "near_match": 23,
+        "unsupported": 38
+      },
+      "oracle_graph": {
+        "near_match": 21,
+        "unsupported": 37
+      }
+    },
+    "note": "Diagnostic only; does not alter any primary/secondary metric."
+  }
+}

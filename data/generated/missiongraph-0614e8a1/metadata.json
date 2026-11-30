@@ -1,0 +1,52 @@
+{
+  "dataset_id": "missiongraph-0614e8a1",
+  "name": "final-distractor",
+  "description": "FINAL distractor primary benchmark (depths 5-9, 30/depth, 30 distractors)",
+  "seed": 9101,
+  "generator_version": "2.0.0",
+  "config_hash": "2571f118205ae3e8",
+  "created_at": "2026-09-18T20:31:01.677848+00:00",
+  "total_nodes": 1433,
+  "total_edges": 1250,
+  "total_scenarios": 1,
+  "total_questions": 150,
+  "questions_by_depth": {
+    "5": 30,
+    "6": 30,
+    "7": 30,
+    "8": 30,
+    "9": 30
+  },
+  "questions_by_family": {
+    "mission_impact": 150
+  },
+  "graph_config": {
+    "missions": 3,
+    "capabilities_per_mission": 2,
+    "op_services_per_capability": 1,
+    "services_per_op_service": 1,
+    "applications_per_service": 1,
+    "hosts_per_application": 1
+  },
+  "branching_config": {
+    "shared_op_service_probability": 0.0
+  },
+  "noise_config": {
+    "enabled": true,
+    "distractor_chains": 30
+  },
+  "question_config": {
+    "primary_family": "mission_impact",
+    "mission_depths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "chains_per_depth": 30,
+    "depths": [],
+    "questions_per_depth": 0,
+    "families": []
+  }
+}
