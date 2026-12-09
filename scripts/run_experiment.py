@@ -108,6 +108,27 @@ def _build_retrievers(methods, scenario, index_dir: Path, top_k: int, max_depth:
             retrievers["iterative_vector_rag"] = IterativeVectorRetriever(
                 vindex, embedder, scenario, IterativeConfig(),
             )
+
+    # Supplementary matched dense control (post hoc): host-seeded query over a
+    # DEPENDS_ON-only corpus, built in memory from the same documents.
+    if "host_seeded_vector_rag" in methods:
+        from missionrag.retrieval.host_seeded_vector_retriever import (
+            HostSeededVectorRetriever,
+            build_dependency_index,
+        )
+        from missionrag.vector.embedding import EmbeddingConfig, SentenceTransformerEmbedder
+        from missionrag.vector.index import VectorIndex
+
+        vindex = VectorIndex.load(index_dir)
+        emb_cfg = EmbeddingConfig(
+            model=vindex.metadata.embedding_model, normalize=vindex.metadata.normalize
+        )
+        vindex.verify_matches(dataset_id=scenario.dataset_id, embedding_config=emb_cfg)
+        embedder = SentenceTransformerEmbedder(emb_cfg)
+        embedding_model = vindex.metadata.embedding_model
+        dep_index = build_dependency_index(vindex.documents, scenario.dataset_id, embedder)
+        retrievers["host_seeded_vector_rag"] = HostSeededVectorRetriever(
+            dep_index, embedder, top_k=top_k)
     return retrievers, embedding_model
 
 

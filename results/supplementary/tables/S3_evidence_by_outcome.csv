@@ -1,0 +1,21 @@
+condition,method,evidence,correct,incorrect,abstained,parse failure,total
+clean,vector_rag,complete,0,0,0,0,0
+clean,vector_rag,incomplete,8,63,78,1,150
+clean,iterative_vector_rag,complete,0,0,0,0,0
+clean,iterative_vector_rag,incomplete,5,34,111,0,150
+clean,graph_rag,complete,150,0,0,0,150
+clean,graph_rag,incomplete,0,0,0,0,0
+clean,oracle_graph,complete,150,0,0,0,150
+clean,oracle_graph,incomplete,0,0,0,0,0
+clean,host_seeded_vector_rag,complete,0,0,0,0,0
+clean,host_seeded_vector_rag,incomplete,0,11,139,0,150
+distractor,vector_rag,complete,0,0,0,0,0
+distractor,vector_rag,incomplete,6,45,99,0,150
+distractor,iterative_vector_rag,complete,0,0,0,0,0
+distractor,iterative_vector_rag,incomplete,3,21,126,0,150
+distractor,graph_rag,complete,150,0,0,0,150
+distractor,graph_rag,incomplete,0,0,0,0,0
+distractor,oracle_graph,complete,150,0,0,0,150
+distractor,oracle_graph,incomplete,0,0,0,0,0
+distractor,host_seeded_vector_rag,complete,0,0,0,0,0
+distractor,host_seeded_vector_rag,incomplete,0,11,139,0,150

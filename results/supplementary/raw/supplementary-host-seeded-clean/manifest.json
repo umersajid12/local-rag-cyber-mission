@@ -1,0 +1,29 @@
+{
+  "experiment_id": "supplementary-host-seeded-clean",
+  "git_commit": "b128fd4ccfc15be952f003207eb078064a9917ee",
+  "dataset_id": "missiongraph-e0dfba4f",
+  "question_family": "mission_impact",
+  "retrieval_methods": [
+    "host_seeded_vector_rag"
+  ],
+  "vector_top_k": 12,
+  "graph_max_depth": 12,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_provider": "ollama",
+  "llm_model_tag": "qwen3:4b-instruct",
+  "llm_model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "ollama_version": "0.34.2",
+  "prompt_version": "v001",
+  "temperature": 0.0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 256,
+  "generation_config_hash": "8fcaae031edad95b",
+  "started_at": "2026-12-09T12:28:31.003982+00:00",
+  "hardware": {
+    "os": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "machine": "x86_64",
+    "processor": "x86_64"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "note": "Post hoc supplementary analysis. Original results unchanged.",
+  "conditions": {
+    "clean": {
+      "vector_rag": {
+        "N": 150,
+        "mission_correct": 8,
+        "exact_ordered_path": 0,
+        "direction_valid_path": 0,
+        "evidence_grounded_path": 0,
+        "original_path_f1_mean": 0.114,
+        "e2e_path_f1_mean": 0.102,
+        "e2e_path_f1_depth_range": "0.053 to 0.156",
+        "steps_reversed": 0,
+        "steps_not_an_edge": 72,
+        "steps_ungrounded": 0
+      },
+      "iterative_vector_rag": {
+        "N": 150,
+        "mission_correct": 5,
+        "exact_ordered_path": 0,
+        "direction_valid_path": 0,
+        "evidence_grounded_path": 1,
+        "original_path_f1_mean": 0.073,
+        "e2e_path_f1_mean": 0.065,
+        "e2e_path_f1_depth_range": "0.007 to 0.161",
+        "steps_reversed": 0,
+        "steps_not_an_edge": 38,
+        "steps_ungrounded": 0
+      },
+      "graph_rag": {
+        "N": 150,
+        "mission_correct": 150,
+        "exact_ordered_path": 104,
+        "direction_valid_path": 104,
+        "evidence_grounded_path": 104,
+        "original_path_f1_mean": 0.938,
+        "e2e_path_f1_mean": 0.898,
+        "e2e_path_f1_depth_range": "0.695 to 1.0",
+        "steps_reversed": 4,
+        "steps_not_an_edge": 79,
+        "steps_ungrounded": 0
+      },
+      "oracle_graph": {
+        "N": 150,
+        "mission_correct": 150,
+        "exact_ordered_path": 102,
+        "direction_valid_path": 102,
+        "evidence_grounded_path": 102,
+        "original_path_f1_mean": 0.933,
+        "e2e_path_f1_mean": 0.892,
+        "e2e_path_f1_depth_range": "0.667 to 1.0",
+        "steps_reversed": 4,
+        "steps_not_an_edge": 85,
+        "steps_ungrounded": 0
+      },
+      "host_seeded_vector_rag": {
+        "N": 150,
+        "mission_correct": 0,
+        "exact_ordered_path": 0,
+        "direction_valid_path": 0,
+        "evidence_grounded_path": 0,
+        "original_path_f1_mean": null,
+        "e2e_path_f1_mean": 0.015,
+        "e2e_path_f1_depth_range": "0.007 to 0.026",
+        "steps_reversed": 0,
+        "steps_not_an_edge": 11,
+        "steps_ungrounded": 0
+      },
+      "graph_only": {
+        "N": 150,
+        "mission_correct": 150,
+        "exact_ordered_path": 150,
+        "direction_valid_path": 150,
+        "evidence_grounded_path": 150,
+        "original_path_f1_mean": null,
+        "e2e_path_f1_mean": 1.0,
+        "e2e_path_f1_depth_range": "1.0 to 1.0",
+        "steps_reversed": 0,
+        "steps_not_an_edge": 0,
+        "steps_ungrounded": 0
+      },
+      "evidence_by_outcome": {
+        "vector_rag": {
+          "incomplete/abstained": 78,
+          "incomplete/correct": 8,
+          "incomplete/incorrect": 63,
+          "incomplete/parse_failure": 1
+        },
+        "iterative_vector_rag": {
+          "incomplete/abstained": 111,
+          "incomplete/correct": 5,
+          "incomplete/incorrect": 34
+        },
+        "graph_rag": {
+          "complete/correct": 150
+        },
+        "oracle_graph": {
+          "complete/correct": 150
+        },
+        "host_seeded_vector_rag": {
+          "incomplete/abstained": 139,
+          "incomplete/incorrect": 11
+        }
+      },
+      "graph_only_vs_graph_rag_exact_path": {
+        "n": 150,
+        "acc_a": 1.0,
+        "acc_b": 0.6933333333333334,
+        "acc_diff": 0.30666666666666664,
+        "paired_counts": {
+          "a_only": 46,
+          "b_only": 0,
+          "both": 104,
+          "neither": 0
+        },
+        "p_value": 2.842170943040401e-14
+      }
+    },
+    "distractor": {
+      "vector_rag": {
+        "N": 150,
+        "mission_correct": 6,
+        "exact_ordered_path": 0,
+        "direction_valid_path": 0,
+        "evidence_grounded_path": 0,
+        "original_path_f1_mean": 0.079,
+        "e2e_path_f1_mean": 0.07,
+        "e2e_path_f1_depth_range": "0.03 to 0.12",
+        "steps_reversed": 1,
+        "steps_not_an_edge": 52,
+        "steps_ungrounded": 0
+      },
+      "iterative_vector_rag": {
+        "N": 150,
+        "mission_correct": 3,
+        "exact_ordered_path": 0,
+        "direction_valid_path": 0,
+        "evidence_grounded_path": 1,
+        "original_path_f1_mean": 0.043,
+        "e2e_path_f1_mean": 0.038,
+        "e2e_path_f1_depth_range": "0.0 to 0.087",
+        "steps_reversed": 3,
+        "steps_not_an_edge": 27,
+        "steps_ungrounded": 0
+      },
+      "graph_rag": {
+        "N": 150,
+        "mission_correct": 150,
+        "exact_ordered_path": 104,
+        "direction_valid_path": 104,
+        "evidence_grounded_path": 104,
+        "original_path_f1_mean": 0.936,
+        "e2e_path_f1_mean": 0.896,
+        "e2e_path_f1_depth_range": "0.682 to 1.0",
+        "steps_reversed": 4,
+        "steps_not_an_edge": 82,
+        "steps_ungrounded": 0
+      },
+      "oracle_graph": {
+        "N": 150,
+        "mission_correct": 150,
+        "exact_ordered_path": 105,
+        "direction_valid_path": 105,
+        "evidence_grounded_path": 105,
+        "original_path_f1_mean": 0.94,
+        "e2e_path_f1_mean": 0.901,
+        "e2e_path_f1_depth_range": "0.705 to 1.0",
+        "steps_reversed": 4,
+        "steps_not_an_edge": 78,
+        "steps_ungrounded": 0
+      },
+      "host_seeded_vector_rag": {
+        "N": 150,
+        "mission_correct": 0,
+        "exact_ordered_path": 0,
+        "direction_valid_path": 0,
+        "evidence_grounded_path": 0,
+        "original_path_f1_mean": null,
+        "e2e_path_f1_mean": 0.015,
+        "e2e_path_f1_depth_range": "0.0 to 0.033",
+        "steps_reversed": 0,
+        "steps_not_an_edge": 11,
+        "steps_ungrounded": 0
+      },
+      "graph_only": {
+        "N": 150,
+        "mission_correct": 150,
+        "exact_ordered_path": 150,
+        "direction_valid_path": 150,
+        "evidence_grounded_path": 150,
+        "original_path_f1_mean": null,
+        "e2e_path_f1_mean": 1.0,
+        "e2e_path_f1_depth_range": "1.0 to 1.0",
+        "steps_reversed": 0,
+        "steps_not_an_edge": 0,
+        "steps_ungrounded": 0
+      },
+      "evidence_by_outcome": {
+        "vector_rag": {
+          "incomplete/abstained": 99,
+          "incomplete/correct": 6,
+          "incomplete/incorrect": 45
+        },
+        "iterative_vector_rag": {
+          "incomplete/abstained": 126,
+          "incomplete/correct": 3,
+          "incomplete/incorrect": 21
+        },
+        "graph_rag": {
+          "complete/correct": 150
+        },
+        "oracle_graph": {
+          "complete/correct": 150
+        },
+        "host_seeded_vector_rag": {
+          "incomplete/abstained": 139,
+          "incomplete/incorrect": 11
+        }
+      },
+      "graph_only_vs_graph_rag_exact_path": {
+        "n": 150,
+        "acc_a": 1.0,
+        "acc_b": 0.6933333333333334,
+        "acc_diff": 0.30666666666666664,
+        "paired_counts": {
+          "a_only": 46,
+          "b_only": 0,
+          "both": 104,
+          "neither": 0
+        },
+        "p_value": 2.842170943040401e-14
+      }
+    }
+  },
+  "primary_paths_identical_across_conditions": "150/150",
+  "sorted_evidence_order_graph_and_oracle": {
+    "clean": {
+      "mission_to_host_order": 298,
+      "other_order": 2
+    },
+    "distractor": {
+      "mission_to_host_order": 298,
+      "other_order": 2
+    }
+  },
+  "host_seeded_included": {
+    "clean": true,
+    "distractor": true
+  }
+}

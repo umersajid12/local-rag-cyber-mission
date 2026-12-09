@@ -1,0 +1,39 @@
+{
+  "methods": [
+    "vector_rag",
+    "iterative_vector_rag",
+    "graph_rag",
+    "oracle_graph",
+    "host_seeded_vector_rag"
+  ],
+  "counts": {
+    "complete/correct": [
+      0,
+      0,
+      150,
+      150,
+      0
+    ],
+    "incomplete/correct": [
+      6,
+      3,
+      0,
+      0,
+      0
+    ],
+    "incomplete/incorrect": [
+      45,
+      21,
+      0,
+      0,
+      11
+    ],
+    "incomplete/abstained": [
+      99,
+      126,
+      0,
+      0,
+      139
+    ]
+  }
+}

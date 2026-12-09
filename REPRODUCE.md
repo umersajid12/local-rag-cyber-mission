@@ -280,6 +280,43 @@ sha256sum data/generated/missiongraph-e0dfba4f/questions.jsonl ../stored_outputs
 
 ---
 
+## Part C. Supplementary post hoc analyses (tag thesis-release-v2)
+
+These analyses were added after the supervisor's review. They never change the
+files of the final run. Everything goes to `results/supplementary/`.
+
+### C1. Rescoring and graph-only baseline (no language model, about 1 minute)
+
+```bash
+python -m pytest tests/unit/test_path_rescoring.py -q   # 11 hand-checked scorer cases
+python scripts/supplementary_analysis.py
+```
+
+The script rescores the 1,200 stored answers with the stricter path metrics
+(end-to-end path F1, direction-aware validity, evidence grounding), computes the
+graph-only baseline (mission and path read from the Graph RAG evidence without the
+model), and writes the tables `S1` to `S8`, the figures and
+`SUPPLEMENTARY_SUMMARY.json`. It also includes the matched dense control when its
+runs are present. This is rescoring, not a new model run.
+
+### C2. Matched dense control (new model runs, about 1.5 hours on a CPU)
+
+```bash
+python scripts/build_vector_index.py --dataset data/generated/missiongraph-e0dfba4f
+python scripts/build_vector_index.py --dataset data/generated/missiongraph-0614e8a1
+bash scripts/supplementary_run_host_seeded.sh
+python scripts/supplementary_analysis.py
+```
+
+One-shot dense retrieval with the canonical host identifier as the query, over the
+DEPENDS_ON documents only (a combined control: both the query and the corpus
+change). Same model digest, prompt, generation settings and 12-document budget as
+the final run. 150 questions per condition, 300 generations. The stored runs are in
+`results/supplementary/raw/`. A rerun can give slightly different answers, as
+explained in B9.
+
+---
+
 ## File map
 
 | What | Where |
@@ -293,3 +330,4 @@ sha256sum data/generated/missiongraph-e0dfba4f/questions.jsonl ../stored_outputs
 | Statistics | `results/final/statistics.json`, `near_match_diagnostic.json` |
 | Tables and figures | `results/final/tables/`, `results/final/figures/` |
 | Run manifests | `results/raw/final-*/manifest.json` |
+| Supplementary analyses (post hoc) | `results/supplementary/` |

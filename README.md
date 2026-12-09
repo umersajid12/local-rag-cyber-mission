@@ -21,7 +21,17 @@ by Syed Umar Moianudin Sajid.
 | `results/raw/` | The 1,200 model answers (`runs.jsonl`) and run manifests |
 | `results/evaluated/` | The score of every answer |
 | `results/final/` | Retrieval-only results, statistics, tables and figures |
+| `results/supplementary/` | Post hoc analyses added after the supervisor's review (tag `thesis-release-v2`): stricter path rescoring, graph-only baseline, matched dense control |
 | `REPRODUCE.md` | How to verify the results or redo the whole experiment |
+
+## Releases
+
+- `thesis-release`: the final run as it was before the supervisor's review.
+- `thesis-release-v2`: adds `results/supplementary/` and the code that produced it
+  (`evaluation/path_rescoring.py`, `retrieval/host_seeded_vector_retriever.py`,
+  `scripts/supplementary_analysis.py`, `scripts/supplementary_run_host_seeded.sh`,
+  `tests/unit/test_path_rescoring.py`). The files of the final run are unchanged.
+  The thesis refers to this tag.
 
 The written experiment plan and the pre-run design check are not included. All
 settings that the run used are in `config/final/`, `prompts/` and the run manifests
